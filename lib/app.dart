@@ -18,5 +18,7 @@ class VentureBridgeApp extends ConsumerWidget {
       themeMode: ThemeMode.system,
       routerConfig: router,
     );
+
+    
   }
 }
